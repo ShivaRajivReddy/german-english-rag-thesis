@@ -1,9 +1,11 @@
-# INCOMPLETE citation DRAFT — NOT READY FOR RELEASE.
-# Required creator metadata (authors) and author order remain undecided.
-# No author, DOI, repository URL, release date or licence is inferred.
-# This file has NOT been claimed to pass the CFF schema.
 cff-version: 1.2.0
-message: "INCOMPLETE citation DRAFT. Do not use as a finalized citation; creator metadata awaits approval."
-title: "German–English permission-filtered RAG evaluation"
-version: "1.3"
+message: "Please cite this software and its supporting results."
 type: software
+title: "German–English Retrieval-Augmented Generation: Frozen v1.3 Experimental Code and Results"
+authors:
+  - family-names: "Dappili"
+    given-names: "Shiva Rajiv Reddy"
+version: "1.3"
+repository-code: "https://github.com/ShivaRajivReddy/german-english-rag-thesis"
+# Reserved Zenodo DOI: 10.5281/zenodo.25214514
+# Add the DOI citation field after publication is verified.
