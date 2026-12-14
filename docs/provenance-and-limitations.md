@@ -69,20 +69,14 @@ PostgreSQL 17.11, with upstream German translation provenance and component
 notices. Those source versions are different from the Python kernel version.
 Translation provenance does not prove that every translated page is equivalent.
 
-## Review identity and AI assistance
+## Annotation review
 
-Frozen CSVs retain `reviewer_id=Bobby_AI_assisted`. The user confirmed that this
-legacy identifier refers to **Shiva Reddy**, who batch-confirmed AI-generated
-annotation proposals, and deferred editing the earlier attribution documents.
-This draft records that mapping without renaming frozen rows or altering those
-documents. The mapping is user-confirmed; it is not independent identity evidence
-or approval of an author list.
-
-The annotation process was AI-assisted proposal plus user batch confirmation,
-not independent human gold validation. There is no second independent annotator,
-measured inter-rater agreement or measured human review time established here.
-Legacy `human_*` column names do not establish any of those properties. AI
-assistance must remain disclosed in publication metadata and methods.
+A language-model assistant generated annotation proposals, which Shiva Reddy
+confirmed in batches. This was not independent bilingual gold-standard validation.
+No second independent annotator, inter-rater agreement measurement or human
+review-time measurement is established. Legacy `human_*` column names do not
+establish those properties. Frozen review records remain unchanged in the
+separate private research archive.
 
 The user separately confirmed **Shiva Rajiv Reddy Dappili** as the sole author
 for this deposit. [CITATION.cff](../CITATION.cff) records that author, title,
