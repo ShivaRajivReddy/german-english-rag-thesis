@@ -1,0 +1,15 @@
+metric,comparison,n_families,n_intents,n_rows,estimate,ci_low,ci_high,valid_bootstrap_draws
+recall_at_5,DE→DE,4,20,20,0.9708333333333333,0.9166666666666666,1.0,2000
+recall_at_5,DE→EN,4,20,20,0.9257142857142857,0.78,1.0,2000
+recall_at_5,EN→DE,4,20,20,0.8785714285714286,0.7035714285714285,1.0,2000
+recall_at_5,EN→EN,4,20,20,0.9466666666666667,0.87,1.0,2000
+recall_at_5,DE→DE minus EN→EN,4,20,20,0.024166666666666663,-0.025833333333333347,0.1,2000
+recall_at_5,DE→EN minus EN→EN,4,20,20,-0.02095238095238095,-0.16785714285714287,0.075,2000
+recall_at_5,EN→DE minus EN→EN,4,20,20,-0.0680952380952381,-0.2511904761904762,0.075,2000
+correct_and_supported,DE→DE,4,8,8,0.25,0.0,0.75,2000
+correct_and_supported,DE→EN,4,8,8,0.25,0.0,0.75,2000
+correct_and_supported,EN→DE,4,8,8,0.25,0.0,0.625,2000
+correct_and_supported,EN→EN,4,8,8,0.75,0.375,1.0,2000
+correct_and_supported,DE→DE minus EN→EN,4,8,8,-0.5,-0.875,-0.125,2000
+correct_and_supported,DE→EN minus EN→EN,4,8,8,-0.5,-0.875,-0.125,2000
+correct_and_supported,EN→DE minus EN→EN,4,8,8,-0.5,-0.875,-0.125,2000

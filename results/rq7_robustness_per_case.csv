@@ -1,0 +1,13 @@
+case_id,family,intent_id,condition,supported,context_answerable,margin,abstained,status,verification_status
+heldout-csv-02-de-en,py-csv,heldout-csv-02,original,0,True,-1.757720947265625,1,candidate,scored
+heldout-csv-02-de-en,py-csv,heldout-csv-02,distractors_changed,0,True,-2.1861572265625,1,candidate,scored
+heldout-csv-02-de-en,py-csv,heldout-csv-02,support_removed,0,False,,1,refusal,not_applicable
+heldout-csv-02-de-en,py-csv,heldout-csv-02,support_replaced,0,False,,1,refusal,not_applicable
+heldout-csv-05-en-en,py-csv,heldout-csv-05,original,1,True,-3.5556640625,1,candidate,scored
+heldout-csv-05-en-en,py-csv,heldout-csv-05,distractors_changed,0,True,-2.43017578125,1,candidate,scored
+heldout-csv-05-en-en,py-csv,heldout-csv-05,support_removed,0,False,,1,refusal,not_applicable
+heldout-csv-05-en-en,py-csv,heldout-csv-05,support_replaced,0,False,,1,refusal,not_applicable
+heldout-pg-select-03-en-en,pg-select,heldout-pg-select-03,original,1,True,1.6025390625,1,candidate,scored
+heldout-pg-select-03-en-en,pg-select,heldout-pg-select-03,distractors_changed,1,True,1.6337890625,1,candidate,scored
+heldout-pg-select-03-en-en,pg-select,heldout-pg-select-03,support_removed,0,False,,1,refusal,not_applicable
+heldout-pg-select-03-en-en,pg-select,heldout-pg-select-03,support_replaced,0,False,,1,refusal,not_applicable

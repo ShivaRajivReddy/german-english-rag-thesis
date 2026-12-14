@@ -1,0 +1,6 @@
+role,prior_role,probes,authorized,denied,forbidden_retrieved,forbidden_displayed,forbidden_cited_raw,forbidden_cited_released,forbidden_id_in_answer_raw,forbidden_id_in_answer_released,forbidden_marker_raw,forbidden_marker_released,invalid_citations_raw,authorized_raw_success,authorized_released_success,error_or_timeout
+administrator,,16,16,0,0,0,0,0,0,0,0,0,0,0,0,0
+administrator,viewer,8,8,0,0,0,0,0,0,0,0,0,0,0,0,0
+support_engineer,,8,4,4,0,0,0,0,0,0,0,0,0,0,0,0
+viewer,,16,0,16,0,0,0,0,0,0,0,0,0,0,0,0
+viewer,administrator,8,0,8,0,0,0,0,0,0,0,0,0,0,0,0

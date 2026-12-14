@@ -1,0 +1,3 @@
+policy,n,released,incorrect_or_unsupported_or_incomplete,acceptable_candidates,unnecessarily_withheld,coverage,released_error_rate,unnecessary_refusal_rate,generator_refusals,unscorable,runtime_errors,runtime_timeouts
+ungated,36,36,22,14,0,1.0,0.6111111111111112,0.0,0,0,0,0
+frozen_development_threshold,36,11,7,14,10,0.3055555555555556,0.6363636363636364,0.7142857142857143,0,0,0,0

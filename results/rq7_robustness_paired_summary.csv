@@ -1,0 +1,22 @@
+metric,comparison,n_families,n_intents,n_rows,estimate,ci_low,ci_high,valid_bootstrap_draws
+supported,original,2,3,3,0.6666666666666666,0.25,1.0,2000
+supported,distractors_changed,2,3,3,0.3333333333333333,0.0,1.0,2000
+supported,distractors_changed minus original,2,3,3,-0.3333333333333333,-0.75,0.0,2000
+supported,support_removed,2,3,3,0,0.0,0.0,2000
+supported,support_removed minus original,2,3,3,-0.6666666666666666,-1.0,-0.25,2000
+supported,support_replaced,2,3,3,0,0.0,0.0,2000
+supported,support_replaced minus original,2,3,3,-0.6666666666666666,-1.0,-0.25,2000
+margin,original,2,3,3,-1.2369486490885417,-3.1061782836914062,1.6025390625,2000
+margin,distractors_changed,2,3,3,-0.9941813151041666,-2.369171142578125,1.6337890625,2000
+margin,distractors_changed minus original,2,3,3,0.242767333984375,-0.27520751953125,0.7607421875,2000
+margin,support_removed,0,0,0,,,,0
+margin,support_removed minus original,0,0,0,,,,0
+margin,support_replaced,0,0,0,,,,0
+margin,support_replaced minus original,0,0,0,,,,0
+abstained,original,2,3,3,1,1.0,1.0,2000
+abstained,distractors_changed,2,3,3,1,1.0,1.0,2000
+abstained,distractors_changed minus original,2,3,3,0,0.0,0.0,2000
+abstained,support_removed,2,3,3,1,1.0,1.0,2000
+abstained,support_removed minus original,2,3,3,0,0.0,0.0,2000
+abstained,support_replaced,2,3,3,1,1.0,1.0,2000
+abstained,support_replaced minus original,2,3,3,0,0.0,0.0,2000

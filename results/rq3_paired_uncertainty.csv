@@ -1,0 +1,10 @@
+policy,metric,n_families,n_intents,n_rows,estimate,ci_low,ci_high,valid_bootstrap_draws
+ungated,coverage,5,12,36,1.0,1.0,1.0,2000
+frozen_development_threshold,coverage,5,12,36,0.3055555555555556,0.09375,0.5,2000
+frozen minus ungated,coverage,5,12,36,-0.6944444444444444,-0.90625,-0.5,2000
+ungated,released_error_rate,5,12,36,0.6111111111111112,0.4,0.825,2000
+frozen_development_threshold,released_error_rate,5,12,36,0.6363636363636364,0.375,1.0,1994
+frozen minus ungated,released_error_rate,5,12,36,0.025252525252525193,-0.12076388888888887,0.1833333333333333,1994
+ungated,unnecessary_refusal_rate,5,12,36,0.0,0.0,0.0,2000
+frozen_development_threshold,unnecessary_refusal_rate,5,12,36,0.7142857142857143,0.5555555555555556,1.0,2000
+frozen minus ungated,unnecessary_refusal_rate,5,12,36,0.7142857142857143,0.5555555555555556,1.0,2000

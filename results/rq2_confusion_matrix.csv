@@ -1,0 +1,7 @@
+human_supported,verifier,count
+True,supported,12
+True,unsupported,5
+True,unscorable,0
+False,supported,11
+False,unsupported,11
+False,unscorable,0
