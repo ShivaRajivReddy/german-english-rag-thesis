@@ -1,20 +1,22 @@
 # Provenance and limitations
 
-## Frozen study, local draft
+## Frozen study and repository
 
 The experiment is frozen at v1.3. The final archive records `FULL_COMPLETE`;
-this draft neither changes the method nor authorizes further tuning. The user's
+this release preparation neither changes the method nor authorizes further tuning. The user's
 pasted research-chat close-out confirms code completion as workflow evidence,
 not an independently replayed session or external scientific certification.
 Thesis writing, institutional approval, journal submission and acceptance are
 separate milestones.
 
-This directory is a local repository-shaped draft, with no git initialization,
-commit, push, upload, remote URL or DOI created during assembly. GitHub is intended
-to precede Zenodo publication, after explicit approval of the public payload.
+The public code/results repository is
+`https://github.com/ShivaRajivReddy/german-english-rag-thesis`.
+The sole author confirmed for this deposit is **Shiva Rajiv Reddy Dappili**.
+Zenodo DOI `10.5281/zenodo.25214514` is reserved for the manual deposit;
+publication and DOI registration have not yet been verified.
 The separate 16-file private reproducibility package remains unchanged and is
 not a public download. Corpus, review inputs and raw context-heavy checkpoints
-were not copied into this draft.
+are not included in this repository.
 
 The source notebook is the exact member exported in the final archive. The
 executed copy is the original final Kaggle notebook, including outputs. Its
@@ -82,11 +84,10 @@ measured inter-rater agreement or measured human review time established here.
 Legacy `human_*` column names do not establish any of those properties. AI
 assistance must remain disclosed in publication metadata and methods.
 
-Author/creator list, author order and final contributor wording remain undecided.
-[CITATION.cff](../CITATION.cff) is explicitly incomplete and omits required creator
-metadata rather than inventing authors. No schema-validity claim is made.
-Reviewer mapping is not authorship approval; DOI, repository URL and release date
-must be added only after the actual records and approvals exist.
+The user separately confirmed **Shiva Rajiv Reddy Dappili** as the sole author
+for this deposit. [CITATION.cff](../CITATION.cff) records that author, title,
+repository and version. The reserved DOI remains a comment until publication
+is verified; no publication date or independent validation is inferred.
 
 ## Methods and denominators
 
@@ -148,27 +149,23 @@ the six support-loss conditions generated refusals. The policy abstained in ever
 condition, including supported baselines. Missing refusal margins are not zeros.
 Small family/block counts restrict precision and generalization.
 
-## Release blockers and privacy boundary
+## Release scope and verification boundary
 
-- Approve creator/author metadata, order and the explicit legacy reviewer mapping.
-  The incomplete citation file is a known release blocker.
-- Decide code, preprocessing, source-document, synthetic-fixture, model and
-  annotation rights separately. Original component notices remain in the private
-  primary pack. Public availability is not blanket redistribution permission.
-  No LICENSE is added and no blanket licence is granted.
-- Review unchanged notebook source/outputs, embedded source capsule, diagnostics,
-  PDF metadata and dataset-derived text for disclosure and redistribution rights.
-  Do not auto-sanitize the frozen copies: any public derivative needs separate
-  approval and must be distinguished from the preserved originals.
-- Bounded scans found no candidates for the selected credential patterns and no
+- [CC BY 4.0](../LICENSE.md) applies to original contributions only. Upstream
+  documentation, dependencies, models and other third-party material retain their
+  own terms. Corpus source notices remain in the private primary pack; that pack
+  and the raw captures are not part of this public code/results deposit.
+- The notebook source, executed outputs, diagnostics and PDFs are preserved.
+  Bounded scans found no candidates for the selected credential patterns and no
   personal `/Users/` or `/home/` paths or email/profile URLs in decoded notebook
-  cell source/outputs. This is not exhaustive secret detection. Generic Kaggle
-  mount paths, cloud/kernel identifiers, execution warnings, PDF creation metadata
-  and notebook outputs remain. Metadata/privacy clearance is still pending.
-- Resolve the live runtime identity mismatch before claiming a fresh compatible
-  replay. No new GPU experiment or full end-to-end run was performed for this draft.
-- Approve the exact public payload, create and verify the actual GitHub record,
-  then the Zenodo record and real DOI. This draft grants none of those approvals.
+  source/outputs. This is screening, not an exhaustive secret or rights audit.
+  Generic Kaggle paths, kernel identifiers, warnings and PDF metadata remain.
+- No fresh GPU replay was performed during release preparation. The runtime
+  identity mismatch described in the reproduction notes remains a replay
+  limitation, not a bypassed guard or evidence of a successful local FULL run.
+- The reserved DOI must be checked against the actual published Zenodo record
+  and files before it is described as registered. A repository DOI does not
+  establish thesis submission, peer review or journal acceptance.
 
 Byte, syntax, CSV, PDF, link and saved-capture analysis checks establish the
 integrity of this local draft only. They do not replace scientific peer review,

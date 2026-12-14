@@ -2,7 +2,7 @@
 
 ## What is available
 
-This draft contains two unchanged notebooks, 19 CSVs and two one-page PDFs.
+This repository contains two unchanged notebooks, 19 CSVs and two one-page PDFs.
 Seventeen CSVs are the complete `rq1`–`rq7` output set. The other two,
 [actual_inference_timings.csv](../results/actual_inference_timings.csv) and
 [item_status.csv](../results/item_status.csv), retain timing IDs, reuse flags and
@@ -12,8 +12,9 @@ linked-attempt diagnostics without copying raw evidence checkpoints.
 The separate **private reproducibility bundle** holds the original corpus,
 reviewed inputs and intact final results ZIP, including raw captures. It is not
 a public download and is not included here. Do not upload it wholesale.
-The copied notebook outputs and joint-reference diagnostic still require
-privacy and redistribution review before any publication.
+The executed notebook and joint-reference diagnostic retain outputs and a short
+reviewed reference answer. Upstream material is not relicensed by the deposit;
+see [licence scope](../LICENSE.md) and [provenance](provenance-and-limitations.md).
 
 ## Required inputs
 
@@ -97,7 +98,8 @@ WHEEL_DIR = ""
 ```
 
 These mount defaults do not mean the inputs are bundled. Import the source into
-Kaggle only after authorization to use those inputs; keep this local draft private.
+Kaggle only after authorization to use those inputs; this repository does not
+grant access to or redistribution rights over the private input package.
 Set the actual mounted primary ZIP/extracted folder in `ARCHIVE_ROOTS` and the
 eight-file review directory in `REVIEW_ROOT`. For the README's FULL configuration:
 

@@ -1,11 +1,11 @@
 # German–English permission-filtered RAG evaluation
 
-Local GitHub draft, version 1.3. **Not cleared for public release.**
+Version 1.3 · Author: **Shiva Rajiv Reddy Dappili**.
 
 This thesis experiment compares retrieval, answer verification, abstention and
 synthetic permission checks for German and English documentation questions.
 It uses three fixed pretrained models, with no training or fine-tuning.
-The frozen experiment reached `FULL_COMPLETE`; this draft does not rerun it.
+The frozen experiment reached `FULL_COMPLETE`; this repository archives the code and results.
 
 ## Main results
 
@@ -54,22 +54,21 @@ the separate private reproducibility bundle; raw captures are not bundled here.
    Python 3.13.16, Tesla T4, Torch 2.11.0+cu130 and CUDA 13.0. Follow the
    [dependency and checkpoint instructions](docs/reproduction.md) before Run All.
    `RESUME_FROM` may point to the exact private final archive; leaving it empty
-   requests new inference. This draft has not exercised a fresh GPU replay.
+   requests new inference. Release preparation did not perform a fresh GPU replay.
 
 Do not change the selected method, threshold, model revisions or source guards.
 A changed implementation or output must fail compatibility checks, not inherit
 old labels. Local reader checks are narrower than a successful FULL replay.
 
-## Scope and publication status
+## Citation, access and licence
 
-Read [provenance and limitations](docs/provenance-and-limitations.md) for the
-family split, AI-assisted review, permissions, model revisions and release blockers.
-The draft omits the private corpus, review inputs, raw answers and checkpoints.
-Included diagnostic tables and notebook outputs still need privacy/rights review.
+Use [CITATION.cff](CITATION.cff) for the author, title and version.
+The reserved Zenodo DOI is `10.5281/zenodo.25214514`; publication and DOI
+registration have not yet been verified. This is a software/results deposit,
+not a journal article or evidence of acceptance.
 
-[CITATION.cff](CITATION.cff) is an **INCOMPLETE citation DRAFT**: creator metadata
-and author order are undecided. No repository URL or DOI has been assigned here.
-Reviewer identity confirmation is not author-list approval. There is no LICENSE;
-code, corpus, models and annotations need separate rights decisions.
-GitHub publication is intended to precede Zenodo publication, after explicit
-payload approval. Neither publication nor any upload is authorized by this draft.
+The corpus, review inputs and raw checkpoints are not bundled. See
+[reproduction instructions](docs/reproduction.md) and
+[provenance and limitations](docs/provenance-and-limitations.md) for access,
+methods and verification scope. Original contributions are licensed under
+[CC BY 4.0](LICENSE.md); third-party material retains its existing terms.
